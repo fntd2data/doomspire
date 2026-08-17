@@ -42,10 +42,10 @@ export function PasswordScreen({ onSuccess }: PasswordScreenProps) {
             <Lock className="w-8 h-8 text-zinc-400" />
           </motion.div>
           <h1 className="text-3xl font-bold text-zinc-100 tracking-wider font-serif mb-2">
-            RESTRICTED ACCESS
+            Development Area
           </h1>
           <p className="text-zinc-500">
-            Enter the clearance code to view {GAME_CONFIG.info.name} databanks.
+            Hey! this area is only for the development of {GAME_CONFIG.info.name}.
           </p>
         </div>
 
@@ -76,7 +76,7 @@ export function PasswordScreen({ onSuccess }: PasswordScreenProps) {
               animate={{ opacity: 1 }}
               className="text-red-500 text-sm mt-3 text-center font-mono"
             >
-              ACCESS DENIED. INVALID CODE.
+              Try that again!
             </motion.p>
           )}
         </motion.form>
